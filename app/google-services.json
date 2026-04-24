@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261956851857",
+    "project_id": "patrolling-project",
+    "storage_bucket": "patrolling-project.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261956851857:android:49fedfc6b0067996d74730",
+        "android_client_info": {
+          "package_name": "com.sveri.patrollingproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3iV9GrBvuaFkhUPKOsAPK2Ysm7_XSVGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
